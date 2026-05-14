@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lexi Scan – Legal</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #f9f9f7;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    header p {
+      font-size: 13px;
+      color: #666;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    nav a {
+      font-size: 13px;
+      font-weight: 600;
+      color: #4f46e5;
+      text-decoration: none;
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1.5px solid #4f46e5;
+    }
+
+    nav a:hover, nav a.active {
+      background: #4f46e5;
+      color: #fff;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .doc { display: none; }
+    .doc.active { display: block; }
+
+    h2 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 6px;
+      color: #1a1a1a;
+    }
+
+    .effective {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 32px;
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #4f46e5;
+      margin: 36px 0 10px;
+    }
+
+    p { margin-bottom: 14px; color: #333; }
+
+    ul {
+      margin: 10px 0 14px 20px;
+      color: #333;
+    }
+
+    ul li { margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 14px 0;
+    }
+
+    th {
+      background: #f0efff;
+      color: #4f46e5;
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 14px;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #eee;
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #fafafa; }
+
+    a { color: #4f46e5; }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 2px;
+    }
+
+    .contact-box {
+      background: #f0efff;
+      border: 1.5px solid #c7c4f8;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-top: 36px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .contact-box a {
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #aaa;
+      padding: 24px;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📖 Lexi Scan – AI Flashcards Maker</h1>
+  <p>Legal documents</p>
+  <nav>
+    <a href="#" class="active" onclick="show('privacy', this)">Privacy Policy</a>
+    <a href="#" onclick="show('terms', this)">Terms &amp; Conditions</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ══════════════════════ PRIVACY POLICY ══════════════════════ -->
+  <div id="privacy" class="doc active">
+    <h2>Privacy Policy</h2>
+    <p class="effective">Effective date: 2026-05-14</p>
+
+    <p>This Privacy Policy applies to the <strong>Lexi Scan – AI Flashcards Maker</strong> app ("Application") for mobile devices, developed by Duyen Dinh ("Service Provider") as a free service.</p>
+
+    <h3>1. Information We Collect</h3>
+    <div class="card">
+      <p>We do not collect any personally identifiable information. The Application does not require you to create an account and never collects your name, email address, or any information that could identify you.</p>
+      <p>The Application collects anonymous usage data to understand how the app is used and help improve it. This data may include, but is not limited to: actions taken within the app (such as starting a review session, adding cards, rating cards, or completing onboarding), language preferences selected during setup, study goal categories, session duration, and card counts. This data contains no personal information and cannot be used to identify you.</p>
+      <p>The analytics service we use also automatically collects information such as, but not limited to, your device type, operating system version, and a randomly generated anonymous device identifier that is not linked to your identity.</p>
+    </div>
+
+    <h3>2. Data Stored on Your Device</h3>
+    <div class="card">
+      <p>All of the following is stored <strong>locally on your device only</strong> and is never transmitted to our servers:</p>
+      <ul>
+        <li>Your flashcard words, translations, and decks</li>
+        <li>Study progress and review history</li>
+        <li>App preferences (language pair, study direction, streak)</li>
+        <li>Your Gemini API key (if you choose to provide one)</li>
+      </ul>
+    </div>
+
+    <h3>3. AI Features — Google Gemini</h3>
+    <div class="card">
+      <p>When you use the Text Scan or Camera Scan features, content you provide — including but not limited to pasted text, photos you take, or images you select from your library — is sent to <strong>Google's Gemini API</strong> for vocabulary extraction. This feature only activates when you explicitly tap the scan button. The Service Provider does not receive or store this content.</p>
+      <p>This data is subject to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> and <a href="https://policies.google.com/terms/generative-ai" target="_blank">Google's Generative AI Terms</a>.</p>
+      <p>Your Gemini API key is your own key, stored only on your device, and is never sent to the Service Provider.</p>
+    </div>
+
+    <h3>4. Translation — MyMemory</h3>
+    <div class="card">
+      <p>When you add a new word, the Application may send information including but not limited to the word being translated and its associated language pair to <strong>MyMemory</strong> (<code>api.mymemory.translated.net</code>) to retrieve a translation. No other information is sent. This service is subject to <a href="https://mymemory.translated.net/doc/usagelimits.php" target="_blank">MyMemory's Terms of Service</a>.</p>
+    </div>
+
+    <h3>5. Third-Party Services</h3>
+    <div class="card">
+      <table>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Privacy Policy</th>
+        </tr>
+        <tr>
+          <td><strong>PostHog</strong> (EU servers)</td>
+          <td>Anonymous analytics</td>
+          <td><a href="https://posthog.com/privacy" target="_blank">posthog.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Google Gemini</strong></td>
+          <td>AI vocabulary extraction</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td><strong>MyMemory</strong></td>
+          <td>Word translation</td>
+          <td><a href="https://mymemory.translated.net/doc/usagelimits.php" target="_blank">mymemory.translated.net</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <h3>6. Device Permissions</h3>
+    <div class="card">
+      <p>The Application may request device permissions including but not limited to:</p>
+      <ul>
+        <li><strong>Camera</strong> — used only when you choose to scan text from a live photo, for the purpose of capturing vocabulary from physical materials.</li>
+        <li><strong>Photo Library</strong> — used only when you choose to select an existing image for scanning. The Application accesses only the image you explicitly select.</li>
+      </ul>
+      <p>These permissions are requested only at the moment you use the relevant feature and are not used for any other purpose.</p>
+    </div>
+
+    <h3>7. Children</h3>
+    <div class="card">
+      <p>The Application does not knowingly target children under the age of 13. Since the Application does not collect any personal information and all user data is stored locally on the device, the Service Provider is unable to identify whether any specific user is a child, or to locate and delete data associated with a particular individual.</p>
+      <p>If you are a parent or guardian and have concerns about your child's use of the Application, the most effective action is to uninstall the Application from their device, which will permanently remove all locally stored data. You may also contact us at <a href="mailto:lexiscan.aiflashcardsmaker@gmail.com">lexiscan.aiflashcardsmaker@gmail.com</a>, and while our ability to act is limited by the anonymous and local nature of the app, we will respond to your inquiry.</p>
+    </div>
+
+    <h3>8. Data Retention and Deletion</h3>
+    <div class="card">
+      <ul>
+        <li><strong>Flashcard data:</strong> Lives entirely on your device. Delete it anytime via Settings → Delete all cards. Uninstalling the app removes all local data.</li>
+        <li><strong>Analytics data:</strong> Retained by PostHog in accordance with <a href="https://posthog.com/privacy" target="_blank">their data retention policy</a>. Because events are fully anonymous, it is not possible to identify or delete events belonging to a specific user.</li>
+      </ul>
+    </div>
+
+    <h3>9. Security</h3>
+    <div class="card">
+      <p>All data transmitted to third-party services (including but not limited to PostHog, Google Gemini, and MyMemory) is sent over encrypted <strong>HTTPS</strong> connections. Your flashcard data never leaves your device.</p>
+    </div>
+
+    <h3>10. Changes to This Policy</h3>
+    <div class="card">
+      <p>This Privacy Policy may be updated periodically. We will update the effective date at the top of this page. Continued use of the Application after changes constitutes your acceptance of the revised policy.</p>
+    </div>
+
+    <div class="contact-box">
+      📬 <strong>Contact:</strong> <a href="mailto:lexiscan.aiflashcardsmaker@gmail.com">lexiscan.aiflashcardsmaker@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ TERMS & CONDITIONS ══════════════════════ -->
+  <div id="terms" class="doc">
+    <h2>Terms &amp; Conditions</h2>
+    <p class="effective">Effective date: 2026-05-14</p>
+
+    <p>By downloading or using <strong>Lexi Scan – AI Flashcards Maker</strong> ("Application"), you agree to these Terms &amp; Conditions. Please read them carefully.</p>
+
+    <h3>1. The Service</h3>
+    <div class="card">
+      <p>Lexi Scan is a free flashcard application that uses spaced repetition to help you learn vocabulary. It is provided by Duyen Dinh ("Service Provider") strictly on an "as is" and "as available" basis.</p>
+    </div>
+
+    <h3>2. Your Gemini API Key</h3>
+    <div class="card">
+      <p>The AI scanning features require a free API key from <a href="https://aistudio.google.com/api-keys" target="_blank">Google AI Studio</a>. By using this feature, you agree to <a href="https://policies.google.com/terms" target="_blank">Google's Terms of Service</a> and <a href="https://policies.google.com/terms/generative-ai" target="_blank">Google's Generative AI Terms</a>. The Service Provider is not responsible for any costs, quota limits, changes to Google's API pricing, or any consequences arising from your use of a third-party API key.</p>
+    </div>
+
+    <h3>3. Your Data</h3>
+    <div class="card">
+      <p>All flashcard data (words, decks, progress) belongs to you and is stored only on your device. The Service Provider does not access, back up, or hold your flashcard data. <strong>If you delete the app or lose your device, your data cannot be recovered by the Service Provider.</strong> You use the Application with full understanding of this limitation.</p>
+    </div>
+
+    <h3>4. Accuracy of AI Results</h3>
+    <div class="card">
+      <p>The AI-generated vocabulary extractions and translations are provided for convenience only. The Service Provider makes no warranty, express or implied, that such output is accurate, complete, or suitable for any particular purpose. You are solely responsible for verifying any content generated by the Application before relying on it.</p>
+    </div>
+
+    <h3>5. Third-Party Services</h3>
+    <div class="card">
+      <p>The Application integrates with third-party services including but not limited to the following. Your use of these services is subject to their own terms, and the Service Provider accepts no responsibility for their availability, accuracy, or conduct:</p>
+      <ul>
+        <li><a href="https://posthog.com/terms" target="_blank">PostHog Terms of Service</a></li>
+        <li><a href="https://policies.google.com/terms" target="_blank">Google Terms of Service</a></li>
+        <li><a href="https://policies.google.com/terms/generative-ai" target="_blank">Google Generative AI Terms</a></li>
+        <li><a href="https://mymemory.translated.net/doc/usagelimits.php" target="_blank">MyMemory Terms of Use</a></li>
+      </ul>
+    </div>
+
+    <h3>6. Acceptable Use</h3>
+    <div class="card">
+      <p>You agree not to use the Application to, including but not limited to:</p>
+      <ul>
+        <li>Submit illegal, harmful, or abusive content to any AI or translation feature</li>
+        <li>Attempt to reverse-engineer, modify, or exploit the Application</li>
+        <li>Use the Application in any way that violates applicable local, national, or international law</li>
+      </ul>
+    </div>
+
+    <h3>7. Disclaimer of Warranties</h3>
+    <div class="card">
+      <p><strong>The Application and all features within it are provided strictly "as is" and "as available," without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, accuracy, reliability, or non-infringement.</strong> The Service Provider makes no representations or warranties that:</p>
+      <ul>
+        <li>The Application will be error-free or uninterrupted</li>
+        <li>Any AI-generated vocabulary, translation, or other output will be accurate, complete, or suitable for any purpose</li>
+        <li>Any third-party service (including but not limited to Google Gemini, MyMemory, or PostHog) will remain available, accurate, or free of charge</li>
+        <li>Data stored on your device will not be lost due to device failure, operating system updates, or any other cause</li>
+      </ul>
+      <p><strong>You use the Application entirely at your own risk.</strong></p>
+    </div>
+
+    <h3>8. Limitation of Liability</h3>
+    <div class="card">
+      <p><strong>To the fullest extent permitted by applicable law, the Service Provider, its developer, affiliates, and licensors shall have no liability whatsoever for any loss or damage of any kind arising out of or in connection with your use of, or inability to use, the Application.</strong> This includes but is not limited to:</p>
+      <ul>
+        <li>Loss of flashcard data, study progress, or any content stored on your device</li>
+        <li>Inaccurate, misleading, or incorrect AI-generated vocabulary or translations</li>
+        <li>Costs, charges, or quota limits incurred through your use of a third-party API key (including Google Gemini)</li>
+        <li>Any actions, decisions, or outcomes made in reliance on content generated by the Application</li>
+        <li>Interruption or unavailability of the Application or any third-party service it depends on</li>
+        <li>Any security incident, data breach, or loss affecting data stored locally on your device</li>
+        <li>Any harm, direct or indirect, resulting from your use of or inability to use the Application</li>
+      </ul>
+      <p><strong>The Service Provider accepts no responsibility for any consequences, direct or indirect, resulting from your use of this Application or any third-party service accessed through it.</strong></p>
+      <p>In jurisdictions that do not allow the exclusion or limitation of liability, the Service Provider's liability is limited to the minimum extent permitted by law.</p>
+    </div>
+
+    <h3>9. Changes to These Terms</h3>
+    <div class="card">
+      <p>These Terms may be updated periodically. The effective date at the top will reflect the latest revision. Continued use of the Application after changes constitutes your acceptance of the revised Terms.</p>
+    </div>
+
+    <h3>10. Governing Law</h3>
+    <div class="card">
+      <p>These Terms are governed by the laws of Vietnam, without regard to conflict of law provisions.</p>
+    </div>
+
+    <div class="contact-box">
+      📬 <strong>Contact:</strong> <a href="mailto:lexiscan.aiflashcardsmaker@gmail.com">lexiscan.aiflashcardsmaker@gmail.com</a>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Duyen Dinh · Lexi Scan – AI Flashcards Maker
+</footer>
+
+<script>
+  function show(id, link) {
+    document.querySelectorAll('.doc').forEach(d => d.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    link.classList.add('active');
+    return false;
+  }
+</script>
+
+</body>
+</html>
